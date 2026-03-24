@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632836469386",
+    "project_id": "elsa-events",
+    "storage_bucket": "elsa-events.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632836469386:android:e6de2b8c5c0830bf82b373",
+        "android_client_info": {
+          "package_name": "com.example.trying_flutter_elsa_alphav1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLw-fIvHf_WnchwUcU0CTbVtIg-Lsor4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

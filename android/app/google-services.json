@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46644723562",
+    "project_id": "elsavienna-52793",
+    "storage_bucket": "elsavienna-52793.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46644723562:android:e07c8c73aeeda38ce36f13",
+        "android_client_info": {
+          "package_name": "com.example.trying_flutter_elsa_alphav1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg0_wqx582_iOwT34QQygbcfYbD29O9W0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
